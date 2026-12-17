@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>UT box｜Web 百葉箱（Web サイトギャラリー）</title>
+<meta name="description" content="Web デザイン・UI/UX、WordPress、実装情報の参考サイト集です。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="web">
+
+<a class="skip" href="#main">本文へスキップ</a>
+
+<header class="site-head">
+  <div class="wrap site-head__in">
+    <a class="brand" href="index.html">
+      <span class="brand__mark">UT BOX</span>
+      <span class="brand__sub">Web サイト分析『百葉箱』</span>
+    </a>
+    <nav class="nav" aria-label="メインメニュー">
+      <a href="index.html">トップ</a>
+      <a href="web.html" aria-current="page">Web 百葉箱</a>
+      <a href="design.html">デザイン百葉箱</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="box">
+        <div class="box__roof"></div>
+        <div class="box__body">
+          <div>
+            <p class="eyebrow">Web Site Gallery</p>
+            <h1 class="hero__title">見て、写して、<br><em>自分の型にする</em>。</h1>
+            <p class="hero__lead">デザインと UI/UX、WordPress、実装まわり。<br>手が止まったときに開ける引き出しです。</p>
+          </div>
+          <div class="box__slats louver" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="box__legs" aria-hidden="true"><span></span><span></span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">WEB SITE GALLERY</p>
+        <h2>Web 百葉箱</h2>
+        <span class="count" id="gallery-count"></span>
+      </div>
+
+      <div id="gallery"></div>
+
+      <p class="note">
+        参考サイトの追加・削除は <code>assets/data.js</code> の
+        <code>web</code> を編集してください。カテゴリごと増やすこともできます。
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap site-foot__in">
+    <span>UT BOX — 社内共有用</span>
+    <span>編集は assets/data.js</span>
+  </div>
+</footer>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

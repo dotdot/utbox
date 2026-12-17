@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>UT box｜Web サイト分析『百葉箱』</title>
+<meta name="description" content="サイト分析レポートと参考サイトを一箇所にまとめた社内共有ページです。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="top">
+
+<a class="skip" href="#main">本文へスキップ</a>
+
+<header class="site-head">
+  <div class="wrap site-head__in">
+    <a class="brand" href="index.html">
+      <span class="brand__mark">UT BOX</span>
+      <span class="brand__sub">Web サイト分析『百葉箱』</span>
+    </a>
+    <nav class="nav" aria-label="メインメニュー">
+      <a href="index.html" aria-current="page">トップ</a>
+      <a href="web.html">Web 百葉箱</a>
+      <a href="design.html">デザイン百葉箱</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ヒーロー ─ 百葉箱そのものを組み立てた形 -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="box">
+        <div class="box__roof"></div>
+        <div class="box__body">
+          <div>
+            <p class="eyebrow">Observation &amp; Record</p>
+            <h1 class="hero__title">測って、記録して、<br><em>みんなで開ける箱</em>。</h1>
+            <p class="hero__lead">
+              分析レポート（HTML）と、制作の参考にするサイトを一箇所に集めています。
+              上の段はこれまでの分析結果、下の段は引き出しとしてのギャラリーです。
+            </p>
+          </div>
+          <!-- <div class="box__slats louver" aria-hidden="true"></div> -->
+          <div class="box__slats-sh" aria-hidden="true"><img src="assets/img/knowledge-box-logo2.png" alt="ウェブ百葉箱"></div>
+        </div>
+      </div>
+      <div class="box__legs" aria-hidden="true"><span></span><span></span></div>
+    </div>
+  </section>
+
+  <!-- サイト分析レポート -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">01</p>
+        <h2>サイト分析レポート</h2>
+        <span class="count" id="reports-count"></span>
+      </div>
+
+      <div class="reports" id="reports"></div>
+
+      <p class="note">
+        レポートを追加するときは、HTML ファイルを <code>reports/</code> フォルダに入れて、
+        <code>assets/data.js</code> の <code>reports</code> に 1 件ぶん書き足してください。
+      </p>
+    </div>
+  </section>
+
+  <!-- ギャラリー入口 -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">02</p>
+        <h2>ギャラリー</h2>
+      </div>
+
+      <div class="gates">
+        <a class="gate" href="web.html">
+          <span class="gate__slats louver" aria-hidden="true"></span>
+          <span class="gate__in">
+            <span class="gate__en">WEB SITE GALLERY</span>
+            <span class="gate__ja">Web 百葉箱</span>
+            <span class="gate__desc">
+              デザイン・UI/UX、WordPress、実装まわりのお役立ち情報。
+              作りはじめる前に開ける引き出し。
+            </span>
+            <span class="gate__go">開く →</span>
+          </span>
+        </a>
+
+        <a class="gate" href="design.html">
+          <span class="gate__slats louver" aria-hidden="true"></span>
+          <span class="gate__in">
+            <span class="gate__en">DESIGN GALLERY</span>
+            <span class="gate__ja">デザイン百葉箱</span>
+            <span class="gate__desc">
+              グラフィックとエディトリアル。
+              版面や配色の当たりをつけたいときに。
+            </span>
+            <span class="gate__go">開く →</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap site-foot__in">
+    <span>UT BOX — 社内共有用</span>
+    <span>編集は assets/data.js</span>
+  </div>
+</footer>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
